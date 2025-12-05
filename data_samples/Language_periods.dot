@@ -1,0 +1,5 @@
+digraph Tree {
+"Old Frisian" [label="Old Frisian\nfader, feder"];
+"West Frisian" [label="West Frisian\nfaar"];
+"Old Frisian" -> "West Frisian";
+}
