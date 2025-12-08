@@ -1,5 +1,4 @@
-# OED Etymology Visualiser  
-*A C++ + Python toolkit for parsing, structuring, and visualising etymological data from the Oxford English Dictionary.*
+<p align="center"> <em>Parse. Visualise. Explore the history of words.</em> </p>*A C++ + Python toolkit for parsing, structuring, and visualising etymological data from the Oxford English Dictionary.*
 
 This project was developed as part of my final year Computer Engineering degree at Trinity College Dublin. It transforms dense, highly technical OED etymology entries into structured data and intuitive visualisations that reveal how words evolve through languages, regions, and time.  
 :contentReference[oaicite:0]{index=0}
@@ -62,6 +61,7 @@ cpp/            # C++ parsing code
 python/         # Python visualisation scripts (Graphviz + Folium)
 data_samples/   # Example input + output PNGs
 docs/           # Dissertation excerpts, notes, references
+
 
 
 
