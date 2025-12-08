@@ -15,6 +15,8 @@ Combining **C++ high-performance parsing** with **Python expressive visualisatio
 ---
 
 ##  Features At a Glance
+**OEDraw.png** — raw OED etymology entry  
+![OEDraw](data_samples/OEDraw.png)
 
 ###  C++ Etymology Parser
 
@@ -24,7 +26,9 @@ Handles complex OED entries with:
 - multiple language sources  
 - cognates & variant forms  
 - stack-based parsing for accurate hierarchy reconstruction  
-- colour-coded terminal output for instant readability  
+- colour-coded terminal output for instant readability
+- **C++DataEntry.png** — output of C++ parser  
+![C++DataEntry](data_samples/C++DataEntry.png)
 
 ---
 
@@ -35,13 +39,17 @@ Handles complex OED entries with:
 - Parent → child → grandparent tracing  
 - Period-of-use metadata  
 - Colour-coded for clarity  
-- Exported as high-resolution PNGs  
+- Exported as high-resolution PNGs
+  **VisualRep.png** — tree representation  
+![VisualRep](data_samples/VisualRep.png)
 
 #### Folium Interactive Maps
 - Geographic origins & spread of languages  
 - Pulls coordinates from Glottolog  
 - Clickable markers for exploration  
-- Colour-coded lineage display  
+- Colour-coded lineage display
+  **FoliumMap.png** — geographic visualisation  
+![FoliumMap](data_samples/FoliumMap.png)
 
 ---
 
@@ -65,13 +73,12 @@ data_samples/ # Raw inputs + generated PNG outputs
 docs/ # Notes, dissertation excerpts, references
 
 
-
 ### Included Visual Samples
 
-- **rawdata.png** — example OED entry  
-- **cpp_output.png** — parsed colourised output  
-- **folium_output.png** — geographic visualisation  
-- **tree_output.png** — Graphviz etymology tree  
+- **C++DataEntry.png** — output of C++ parser  
+- **FoliumMap.png** — geographic visualisation (Folium)  
+- **OEDraw.png** — raw OED etymology entry  
+- **VisualRep.png** — visual representation tree/output 
 
 ---
 
@@ -121,5 +128,6 @@ g++ parser.cpp -o parse
 cd python/
 pip install -r requirements.txt
 python visualise.py
+
 
 
